@@ -1,0 +1,2 @@
+# Deep-Learning-week9-Actividad-9-Implementaci-n-de-Data-Augmentation-y-Transfer-Learning-en-Im-genes
+Data Augmentation:  text ✓ Reduce varianza del modelo ✓ Simula data real (rotación, iluminación) ✗ Puede introducir ruido si es excesivo Transfer Learning:  text ✓ Aprende features robustas (bordes, texturas) ✓ Converge 10x más rápido ✗ Domain shift si dataset muy diferente ✗ Catastrófico forgetting si fine-tuning agresivo
